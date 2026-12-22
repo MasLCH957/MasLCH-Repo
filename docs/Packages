@@ -1,6 +1,6 @@
 Package: com.maslch.nodejs
 Name: Node.js (roothide)
-Version: 26.15.1-1
+Version: 26.15.1-2
 Architecture: iphoneos-arm64e
 Section: Development
 Priority: optional
@@ -22,11 +22,11 @@ Description: Node.js 26.15.1 runtime for Dopamine-roothide (iOS 16.5+)
  The launcher resolves the randomized jbroot path at runtime, so it
  keeps working after re-jailbreaking without editing any script.
 Tag: purpose::console, role::developer
-Filename: pool/main/c/com.maslch.nodejs/com.maslch.nodejs_26.15.1-1_iphoneos-arm64e.deb
-Size: 17333912
-MD5sum: 14637a5f68bf0881d520cb1889d975d2
-SHA1: a4c173bcf8a059d961570a2d9b7c4c6b50838aa7
-SHA256: 44a005271ec694ae80feb9b16ca651298321b247d9cee59d66dc466cc270f554
+Filename: pool/main/c/com.maslch.nodejs/com.maslch.nodejs_26.15.1-2_iphoneos-arm64e.deb
+Size: 17333960
+MD5sum: 72e48ba3dc0215c47dbcfdea8fa560a4
+SHA1: 98c4d1f7b083ba76547294f1fef56614d745bfb9
+SHA256: 55ecce00a721638b32f5d49bd45b55dfa294c0df66c1bc927f81f837808823b3
 
 Package: com.maslch.nodejs-npm
 Name: Node.js + npm (roothide)
@@ -59,7 +59,7 @@ SHA256: acf00cba0e676e369e86c899271ca3c5fa867e869e61a724b3b6532da634f11e
 
 Package: com.maslch.npm
 Name: npm (roothide)
-Version: 11.21.3-1
+Version: 11.21.3-2
 Architecture: iphoneos-arm64e
 Section: Development
 Priority: optional
@@ -78,8 +78,8 @@ Description: npm 11.21.3 + npx for Dopamine-roothide (iOS 16.5+)
  The launchers resolve the randomized jbroot path at runtime, so they
  keep working after re-jailbreaking without editing any script.
 Tag: purpose::console, role::developer
-Filename: pool/main/c/com.maslch.npm/com.maslch.npm_11.21.3-1_iphoneos-arm64e.deb
-Size: 1842688
-MD5sum: d5fd27028f46c23d3cdc4e623b8dffde
-SHA1: 31d8f3dc86bf82b56895bf0ada20d4b5aa7dda2c
-SHA256: 7b9379bdcde49096533ea48adccf5b5c6a89f74de4518259a4628687766a2967
+Filename: pool/main/c/com.maslch.npm/com.maslch.npm_11.21.3-2_iphoneos-arm64e.deb
+Size: 1842616
+MD5sum: 6206b85c932f22875d84bb481de09431
+SHA1: 46381395ac4221114995d74fe7e1e9ac9419a238
+SHA256: 8857c33fa0040f0312b4d5465e3c6aff711e0becdaee98a2cf5e7ad2f0ad66d0

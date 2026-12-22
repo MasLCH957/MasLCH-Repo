@@ -9,30 +9,30 @@ Version: 1.0
 Architectures: iphoneos-arm64e
 Components: main
 Description: MasLCH957's personal jailbreak packages
-Date: Tue, 22 Dec 2026 16:19:48 GMT
+Date: Tue, 22 Dec 2026 16:35:21 GMT
 MD5Sum:
- 229dda3b511b956d8b096ffcdb3ab5b0             3413 Packages
- d65f120e978f089b782b55b44da1083c             1248 Packages.gz
+ 416d960712939fa4f8e2b45e1522dffe             3413 Packages
+ c2f21f11a2ab63d42d5d7594b860d6d5             1251 Packages.gz
 SHA1:
- e3d89cfa3d6f260d219589d143ca69ecf0368370             3413 Packages
- a15f5dcdba9c644a6d76cc5b5dc0f3d1975e902b             1248 Packages.gz
+ dd7b27068eeb543a71a018d2e5e1bcc39c632d0f             3413 Packages
+ 7d8fc75bfda96aa7afe77ff0c1bafb9af3349bc0             1251 Packages.gz
 SHA256:
- eb514715a7c8c971f5404d5e82526fffec2c700d90709e4c0bad7416962e53b2             3413 Packages
- 8ccfc150b60e3b1ac1d31526642615843cda92444c61658a7b95cacc42b56bdf             1248 Packages.gz
+ 73303b81b3bc42da99a0ae1badecddf93a94ab76882ec57028e93ceca1707684             3413 Packages
+ 35cbb046c46e76b470f74b4c24e2b97c64ee165e0657bd17d3ffa1d54db9e634             1251 Packages.gz
 
 -----BEGIN PGP SIGNATURE-----
 
-wsFzBAEBCgAdBQJrKqMkFiEE7+fVOtfRzJleX8NnNjIN763XJQ8ACgkQNjIN763X
-JQ/ehg//TBIUoNA0TwaCd1rogkpSTo987VGiqJgBZD6qmF1BUT4gi3vgMWEtd+1q
-zaXSowmY3GEMbRxaOvit2o1UUiCHtnDofHVB7yf052IyWEB5iDlBiDb6RjipqoZd
-S/DbuVQn9O20rK/B5hhsRwvpsM3wBWA+sN1tNlGgXVM72gK2tO0c8Ynbr6CsjDc2
-yVv8yXzasDFplBRFwnvZHM53m5IE8sRI+ji9RCGSj5rzpedvhApOwJLJMgcFpxts
-gL735tPaS7euCHjzHjJquGnHfc9AceaSIPPSZnIKsfR0Q2y4Voow1F4g0HIQl2dd
-uayg9Qxy2pCI3ZqMp59UNdh+9NQlb4zlGXFSesFZuDxLn521xy3CQlniRVhB2l+t
-/ECI5p18nWud8eLg84UUacZU1SrUjCKoTNFyyOK4mlgm1+utm+v+2Dd+THvi4sLE
-84Lbdta4yqvHThqfHcBgG3IXUbMHsz1aBHyUlmb4cZMyyq3gAD9eOKK5qoJIW7Rp
-YgkVtUuRAVrzjTWCBhgebVedVWhTEr9hJpam5cLoDiclDqU4yT/82gnMnzFvk32M
-sfnFrPsqhHSlYgaBtQW/TnO59Hpr+QRrgj1L55tVJ83S2TBO2lfQKxzdwtHoIR5Q
-CqIbSXunFgqz8FylV60mP1XFcha6fJ7128NJszvRpUaw5GrKh6M=
-=+cRb
+wsFzBAEBCgAdBQJrKqbJFiEE7+fVOtfRzJleX8NnNjIN763XJQ8ACgkQNjIN763X
+JQ+p9xAAqCEYcfxWtLX2HwyrgE1VaELPrKEREU8aF7w4sg/ugLlYQxLInymKyVfz
+DaFiK/PVMPgGR9AZrbVkjXIETHG0K9zgycS0/r98HvAVvuXWnxKBP6CKXVsAoW8X
+7KYaAExoABPnLhcAeVhY0uLzlMHN0WrdTxkzJkBhUM3Z+PGgWt3Gm1uxAcNC8iPJ
+G4vc7OAis1ee5M3TTIPui+QKop+V77sa33j1NFLEuBTVGE9jYTq+M/74kSGdYcTb
+1dB6xPTB5La+DwtB2gX++p6NvOTKzlT5nJkHovrFQbiIqqtWGuONEA4LSQ+a9VUK
+RoDBf0NGFojdtecjFfUqv8r0cP7Ns4SxEVZC5n4gBPDJfz31evLI/WdFONmDJH6Y
+DkEw29z7Nk7DdDuTy3LPVz5LEFsqFL5918ts3MHzP3SSnVHOuLWspG/MhOQ9XlNk
+xvbTYxEppx2i4DSz3xzlxeB0450x4TgjPAFmN+E/8plT0GtnMYNyPaYoF7dl3sQE
+0LMIeW24/yDMbapaNo3o0T+I6hNwBDdFrj2OHCnVZcwTEpRG2QTdLfuBFQ3y9PfM
+5YESYDsW2CAtQWnqmDUsAlUJlykAsn8MJkavQjDlXYNHCElKGoRtWV3cwJmP6zkl
+wyEYxJkEvpndBfPyYZqc1jb+/HQ9/JJkrjaE5nME3n44GDrxlBg=
+=R72k
 -----END PGP SIGNATURE-----
