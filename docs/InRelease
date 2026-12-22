@@ -9,30 +9,30 @@ Version: 1.0
 Architectures: iphoneos-arm64e
 Components: main
 Description: MasLCH957's personal jailbreak packages
-Date: Tue, 22 Dec 2026 16:44:06 GMT
+Date: Tue, 22 Dec 2026 16:50:17 GMT
 MD5Sum:
- 9b3125d56c99454faacee034ff7ca800             3413 Packages
- 683b3c8784b68cf4618db8b39f551a0a             1247 Packages.gz
+ 6d0f1aac7afca6f5ebc71d5ba67f7e5a             3413 Packages
+ a6b63ffe3bbcdc785a1c4d35dad06b59             1247 Packages.gz
 SHA1:
- 0be4de3d854d0f8240d3de527a27ef7eee238ce5             3413 Packages
- 4334a9936c30cc170e8a9f775a4cede9d7c7c235             1247 Packages.gz
+ 451996f7baa63506123cd8f34588075f657c1584             3413 Packages
+ bddc927946b28d4ecb71947c64d88971e1c16f66             1247 Packages.gz
 SHA256:
- 293074a2b289d08c2908a23d17df82f298075eb0fb16d613320951a25ab37c9d             3413 Packages
- 7df89350d34f0ec104bd54144760e70023a627d1d1fca0298da1139a2e0838a8             1247 Packages.gz
+ 72d9bb4163ef7141b6289d983ebf1b2969be4b67c9ae6fcf5aee6bce1b589751             3413 Packages
+ de498f642d9e8260ec0170eb1a4edc19aa575dd0e8d9cda793c6bce176ab0a6c             1247 Packages.gz
 
 -----BEGIN PGP SIGNATURE-----
 
-wsFzBAEBCgAdBQJrKqjWFiEE7+fVOtfRzJleX8NnNjIN763XJQ8ACgkQNjIN763X
-JQ9Hjw//UTb2R9ffYHYqDbD+qfuBEGgLXaFRDARvnieu1yuGtS4M1SJ2FJoqCMAs
-lYl/n8c5vAgI0T4WtUM6QPTtiMu4Ezn7hb6m525SoUBMRnU2N7/bT+M3RmuS601l
-taO0sEsh54pEGLvtyitgAFL2a6rnj+R4ZV05bc2liUResN1jb+bH1pp9dY7kfUTw
-qFZKRs21YQgOonW69mSX6voestUYNsgSzBxjCnWdq5aKzfee18deCd6qC86kU12g
-OM4cy9JR9Jq9IvXjypBiUDgRop7477/OS1NFTNldhS3IVraAFryNpntcDvofECNZ
-y28WNzDjsezMpIoDtNSkDxIdUWvH2YvGSgHm5RKX0L/4IDb7zgwGUWXdslMhhnGl
-OIwYQ+utbLDQLEcW/4F5xIdqaCP+PR2HisqTV/CxMw1ZBXrpaheiddNj81SsiiPH
-08w8hS6/J/HNAl4IFve8cWp3rNEKYBuxFvPMbmCT/rmpmaf6WXxNxLiQ03YSveZ0
-wLUDTJyZ0lu8F14h+tMWdj8dGMXphGlcQ/t6q51oGDnZaXfp3tQtUsOERZLOOYYQ
-7QHqmhwtSn3H/KnxTu1ZpwdvabtxG8OGHMZOl0eJq0JzosFpPO2cxwIWrjAQminU
-mwE6TqPdqUMn8UEB49yAO7cYvhkvhsqn2WhMe7i+PTmDRpD5hHc=
-=424H
+wsFzBAEBCgAdBQJrKqpJFiEE7+fVOtfRzJleX8NnNjIN763XJQ8ACgkQNjIN763X
+JQ9dPxAAtkFDK1xbRBacOS4157IdcNX5R+CYkohS/D40/sOkGh/Sq5rW2WDozpcq
+qayA73qPppJl3yTNSppyAK7+LmsAhtB2twU/LtNVZKLv6pThBTa/fQD1/Qn/yLbT
+kCpnddlVciHkev2C2WUQHpHSZK3XStk9soSl7m3t01QlKJJOuJvML7bAdjTaaObc
+7aGxEEjB+mTSONBSxIJ3L02CnHQPqAHRUpzKwB61Jvn4wOvrlQouRFGWlvTsnCK4
+GYk6V7fOVnnFdDVPzxkhJCMcRpSTYGbPfF39lUVjlS2A3HrLDpP1v4xBl+RLixIa
+cEMhzzO9geTkGgfKeGHrjKOLvc5VLlwjBzOaRfbJ99QWuPeM88x65SAvRAa2cPv4
+r08S0LKBbNe8p3wiF8VHVK+YCtLn7NgAE3s121He2rWb2wbYqhiJKVDhyiKUIXhx
+yFYHQ35x+iuxSwhkMzO7O8od0qv8rat1i1IljOaOlIC8A0u4dqwFWPcXHHVW5Ts8
+iSLchGyzt/zJlDF/gslntQNli5qZyH+MIlKms+RqyHomn5pocbfOsYSY010OSjn9
+ZUFz4prT0QZwmBbWRvG2KW1fV0SBOLUYobXpNkB8NbCcwtzQzrgnxqN7p2wViccT
+hOOAfaKc924kRL47P/OLMmzlHuECPP+PqeaonpAWms3E0x3naWA=
+=2DhJ
 -----END PGP SIGNATURE-----

@@ -1,6 +1,6 @@
 Package: com.maslch.nodejs
 Name: Node.js (roothide)
-Version: 26.15.1-3
+Version: 26.15.1-4
 Architecture: iphoneos-arm64e
 Section: Development
 Priority: optional
@@ -22,11 +22,11 @@ Description: Node.js 26.15.1 runtime for Dopamine-roothide (iOS 16.5+)
  The launcher resolves the randomized jbroot path at runtime, so it
  keeps working after re-jailbreaking without editing any script.
 Tag: purpose::console, role::developer
-Filename: pool/main/c/com.maslch.nodejs/com.maslch.nodejs_26.15.1-3_iphoneos-arm64e.deb
-Size: 17333572
-MD5sum: 6eabaeb95d235edd4e2ac69735f8967c
-SHA1: 9566c990a11733897c709fe6862b6d22c5f9cf27
-SHA256: edee92052f1f4e7d19c1ecc7d6358e1bbaf5c0d8c694996a9192de3da952ed7a
+Filename: pool/main/c/com.maslch.nodejs/com.maslch.nodejs_26.15.1-4_iphoneos-arm64e.deb
+Size: 17334280
+MD5sum: 146d0867466dcd4395c5738259c7f991
+SHA1: 1687825b055645d9e494cc4f7bf5ce1cb4c62593
+SHA256: 6e598068853d37bd3131519817b4dda9b7526f1ef616b47556c6c94b4c198fe0
 
 Package: com.maslch.nodejs-npm
 Name: Node.js + npm (roothide)
@@ -59,7 +59,7 @@ SHA256: acf00cba0e676e369e86c899271ca3c5fa867e869e61a724b3b6532da634f11e
 
 Package: com.maslch.npm
 Name: npm (roothide)
-Version: 11.21.3-3
+Version: 11.21.3-4
 Architecture: iphoneos-arm64e
 Section: Development
 Priority: optional
@@ -78,8 +78,8 @@ Description: npm 11.21.3 + npx for Dopamine-roothide (iOS 16.5+)
  The launchers resolve the randomized jbroot path at runtime, so they
  keep working after re-jailbreaking without editing any script.
 Tag: purpose::console, role::developer
-Filename: pool/main/c/com.maslch.npm/com.maslch.npm_11.21.3-3_iphoneos-arm64e.deb
-Size: 1842776
-MD5sum: 926c66b3a4f9ba8053d4aa47e3fa1441
-SHA1: 2cdd0e6bd576d1f1c2db01cc8164934440475c43
-SHA256: 9894eafc69074b218fbedf7c2b288eea8d324dd5e3b2c4cfec40f00de4e8e30b
+Filename: pool/main/c/com.maslch.npm/com.maslch.npm_11.21.3-4_iphoneos-arm64e.deb
+Size: 1842520
+MD5sum: 350a78b194d4301eee7d2b78b8484c87
+SHA1: 7145eaa3d89cf0ca0a7b21f11f7e09b0045fbdb3
+SHA256: 3eba1cc29c18f9575ac4bccd484b9955e396de6850205a23457c5f6579e80b29
