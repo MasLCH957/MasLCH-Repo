@@ -6,13 +6,13 @@ Version: 1.0
 Architectures: iphoneos-arm64e
 Components: main
 Description: MasLCH957's personal jailbreak packages
-Date: Tue, 22 Dec 2026 16:44:07 GMT
+Date: Tue, 22 Dec 2026 16:50:18 GMT
 MD5Sum:
- 9b3125d56c99454faacee034ff7ca800             3413 main/binary-iphoneos-arm64e/Packages
- 683b3c8784b68cf4618db8b39f551a0a             1247 main/binary-iphoneos-arm64e/Packages.gz
+ 6d0f1aac7afca6f5ebc71d5ba67f7e5a             3413 main/binary-iphoneos-arm64e/Packages
+ a6b63ffe3bbcdc785a1c4d35dad06b59             1247 main/binary-iphoneos-arm64e/Packages.gz
 SHA1:
- 0be4de3d854d0f8240d3de527a27ef7eee238ce5             3413 main/binary-iphoneos-arm64e/Packages
- 4334a9936c30cc170e8a9f775a4cede9d7c7c235             1247 main/binary-iphoneos-arm64e/Packages.gz
+ 451996f7baa63506123cd8f34588075f657c1584             3413 main/binary-iphoneos-arm64e/Packages
+ bddc927946b28d4ecb71947c64d88971e1c16f66             1247 main/binary-iphoneos-arm64e/Packages.gz
 SHA256:
- 293074a2b289d08c2908a23d17df82f298075eb0fb16d613320951a25ab37c9d             3413 main/binary-iphoneos-arm64e/Packages
- 7df89350d34f0ec104bd54144760e70023a627d1d1fca0298da1139a2e0838a8             1247 main/binary-iphoneos-arm64e/Packages.gz
+ 72d9bb4163ef7141b6289d983ebf1b2969be4b67c9ae6fcf5aee6bce1b589751             3413 main/binary-iphoneos-arm64e/Packages
+ de498f642d9e8260ec0170eb1a4edc19aa575dd0e8d9cda793c6bce176ab0a6c             1247 main/binary-iphoneos-arm64e/Packages.gz
