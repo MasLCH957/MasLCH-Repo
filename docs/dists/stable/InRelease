@@ -9,30 +9,30 @@ Version: 1.0
 Architectures: iphoneos-arm64e
 Components: main
 Description: MasLCH957's personal jailbreak packages
-Date: Tue, 22 Dec 2026 16:19:49 GMT
+Date: Tue, 22 Dec 2026 16:35:22 GMT
 MD5Sum:
- 229dda3b511b956d8b096ffcdb3ab5b0             3413 main/binary-iphoneos-arm64e/Packages
- d65f120e978f089b782b55b44da1083c             1248 main/binary-iphoneos-arm64e/Packages.gz
+ 416d960712939fa4f8e2b45e1522dffe             3413 main/binary-iphoneos-arm64e/Packages
+ c2f21f11a2ab63d42d5d7594b860d6d5             1251 main/binary-iphoneos-arm64e/Packages.gz
 SHA1:
- e3d89cfa3d6f260d219589d143ca69ecf0368370             3413 main/binary-iphoneos-arm64e/Packages
- a15f5dcdba9c644a6d76cc5b5dc0f3d1975e902b             1248 main/binary-iphoneos-arm64e/Packages.gz
+ dd7b27068eeb543a71a018d2e5e1bcc39c632d0f             3413 main/binary-iphoneos-arm64e/Packages
+ 7d8fc75bfda96aa7afe77ff0c1bafb9af3349bc0             1251 main/binary-iphoneos-arm64e/Packages.gz
 SHA256:
- eb514715a7c8c971f5404d5e82526fffec2c700d90709e4c0bad7416962e53b2             3413 main/binary-iphoneos-arm64e/Packages
- 8ccfc150b60e3b1ac1d31526642615843cda92444c61658a7b95cacc42b56bdf             1248 main/binary-iphoneos-arm64e/Packages.gz
+ 73303b81b3bc42da99a0ae1badecddf93a94ab76882ec57028e93ceca1707684             3413 main/binary-iphoneos-arm64e/Packages
+ 35cbb046c46e76b470f74b4c24e2b97c64ee165e0657bd17d3ffa1d54db9e634             1251 main/binary-iphoneos-arm64e/Packages.gz
 
 -----BEGIN PGP SIGNATURE-----
 
-wsFzBAEBCgAdBQJrKqMlFiEE7+fVOtfRzJleX8NnNjIN763XJQ8ACgkQNjIN763X
-JQ+BEw//dacwdYev2KKA62dJYRcsDCr27Hvpn4qlaTOP+usveOlS4XiponAvYswC
-cwNQNeXv3X/hPt8NR8KEQHXH2JJIRTmKjjEUFUHafUgR6mmiiyTAVc9ZrkbKWStn
-8N+G2dm/g5oslEHJDW/ucZ7gnBa+zPIifRT7sWWDmymPFYvRRZHHerR3oezBMU/v
-L65kR7vswcTM8C7kq3q8vKduT1N8q5kTxQ9b5RX4XUbBEogFsAsCnzBjqahPXS+v
-/H7hg1C96UdYwvlG2VrdRzyVL2YFJT98dikpsNyZoZmfZq9nbdOCUb9B9Kfrfidg
-IBJ3tZaXrP8ZmfLnUr3k+SalRDZePLlIh7zfC30QJvBzHQJtrITk0VyQNsokZ+r+
-J8EjP2LZNyWhWNXBt0ENVUcmwLx1p5xudGhowcQEOuEuRaitvTdMyPx5f3uQDl5N
-Y3IqqLcBp8390MlsFng67yihvzZyv16JsfkDfoc5o6rgvXlYiNNJKdtW8kkewoZp
-h/l1WZZQvSv7Q/uovALoC5LVUKgd10B1EqV1GdS7vGWtO29NjfRd2axBXB5GBVyo
-JOpZyWFEy4FO4isHcPEh9dIBMvsTSQlEkE+4NDaprZrKMn7pmAKgy912t36OOv+I
-hZMXOMKL1MJnSYU5izmlKOma8PBQKeWm2nsnYJAcro60KMb8AcA=
-=IXMY
+wsFzBAEBCgAdBQJrKqbKFiEE7+fVOtfRzJleX8NnNjIN763XJQ8ACgkQNjIN763X
+JQ8LuhAAgPZ8SgpsRytEE+ErSip4MNgLM+EN1hTOdujA56uLMzoQpp+lX8L0GgJ+
+o3eNqz1dX74mb2ybgS8MfBtFS5C8I2uTh4MA3Vunx0jj4leRFgURynT34a2QgguO
+X2WALo4RJ7YsfdvM58qkWZ08ycnauO2qsV19p3O7lshK/mRxqXlBkZ1BJTDKmWA0
+NvymEsnd/c1Dn4PdtZ3EmVppidixRWfyRE8BofHI1WK01tqHEapDlzrVWMPDAYdP
+cSCa4wuzluBfx/dQxqVyRX9adQTzlwx9DP4KioDldAm4pzmtAp1WegmjIxnA3T4F
+Gijv6ws/XuATWDGxbQugxuID431nzSGc54uj2fldN0SIfVUYnWYirK1rV30HJUCa
+yWn49VPI9lfZ8/lb//MGy/+IL9Wn1bNiIOyrkszjJA+kHEsbQhS3rWKbUiKBnwr2
+uakYaotfRhRmSV4tZMyUPqOMpBKRhb/nmYAxVeJ2E6lBknJLiycAI1KvQkHkYq0W
+gWxx/BblpdUxdaWqWSL3bgo6VFiKD3DnjE2U0+VkvVc+bjXMengnHJQo1rDRGenS
+GHcosuKhq/YsMa6icUopRKiZC0WmIOw1ipvS0rExPPIzNeV/38ZWH4XhmMUjaJgT
+a5A4D5ruuGnHG66p6bMrCUL5t5IXFieIF4rS5UdZomhE7FCSynU=
+=ZRsr
 -----END PGP SIGNATURE-----
