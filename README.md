@@ -8,7 +8,7 @@ MasLCH957 的越狱软件源，主要面向 **Dopamine-roothide / rootless** 的
 https://maslch957.github.io/MasLCH-Repo/
 ```
 
-签名公钥指纹：`8DF5 053C B022 0986 4265 425E 7CA2 03CF 6711 09F3`
+签名公钥指纹：`EFE7 D53A D7D1 CC99 5E5F C367 3632 0DEF ADD7 250F`
 
 ## 添加源
 
@@ -40,10 +40,13 @@ apt update
 | 包名 | 版本 | 架构 | 说明 |
 |---|---|---|---|
 | `com.maslch.nodejs-npm` | 18.20.4-1 | `iphoneos-arm64e` | Node.js 18.20.4 + npm 10.9.2，启动器自适配随机化的 jbroot 路径 |
+| `com.maslch.nodejs` | 26.15.1-1 | `iphoneos-arm64e` | Node.js 26.15.1 运行时（iOS 16.5+），启动器自适配随机化的 jbroot 路径 |
+| `com.maslch.npm` | 11.21.3-1 | `iphoneos-arm64e` | npm 11.21.3 + npx，依赖 com.maslch.nodejs |
 
 各项目的详细说明、构建方式与许可信息，见 `projects/<项目名>/`。
 
 ## 仓库结构
+
 
 ```
 MasLCH-Repo/
